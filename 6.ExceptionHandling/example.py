@@ -10,3 +10,12 @@ except:
     print("Cannot divide by zero")
 
 print("Program completed")
+
+
+
+
+
+try:
+   age=15
+
+   if age<=18
